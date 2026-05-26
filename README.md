@@ -27,8 +27,8 @@ Traditional Bindiff tools require manual inspection. With MCP Multi, Claude read
 
 ```bash
 # 1. Install
-git clone https://github.com/mrexodia/ida-pro-mcp.git
-cd ida-pro-mcp
+git clone https://github.com/Torebtr/ida-pro-mcp-multi.git
+cd ida-pro-mcp-multi
 pip install -e .
 
 # 2. Install IDA plugin + configure Claude Code
@@ -168,8 +168,8 @@ multi_diff_function(addr_a="0x401000", addr_b="0x402000", alias_a="v2", alias_b=
 
 ```bash
 # 1. 安装
-git clone https://github.com/mrexodia/ida-pro-mcp.git
-cd ida-pro-mcp
+git clone https://github.com/Torebtr/ida-pro-mcp-multi.git
+cd ida-pro-mcp-multi
 pip install -e .
 
 # 2. 安装 IDA 插件 + 配置 Claude Code
